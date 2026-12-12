@@ -1,6 +1,6 @@
 # Uploads the site to cPanel hosting (dpdatacenter.com) on every push to main.
 # Set these in GitHub: Settings > Secrets and variables > Actions
-#   FTP_SERVER    e.g. ftp.kradassor.com
+#   FTP_SERVER    e.g. web.dpdatacenter.com
 #   FTP_USERNAME  the cPanel FTP account
 #   FTP_PASSWORD  its password
 name: Deploy to cPanel

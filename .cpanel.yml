@@ -1,8 +1,8 @@
 # Used only by cPanel > Files > Git Version Control ("Deploy HEAD Commit").
-# Replace CPANELUSER with your cPanel username.
+# cPanel account: dpdc800
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/CPANELUSER/public_html/
+    - export DEPLOYPATH=/home/dpdc800/public_html/
     - /bin/cp index.html 404.html sw.js manifest.webmanifest robots.txt sitemap.xml og-image.jpg $DEPLOYPATH
     - /bin/cp icon-192.png icon-512.png icon-maskable-512.png apple-touch-icon.png .htaccess $DEPLOYPATH
