@@ -31,7 +31,7 @@ Alternative: cPanel > **Git Version Control** → clone this repo, then *Update 
    - `CNAME` record for `www` → `<your-github-username>.github.io`
 
 ## Document counter
-The "documents created" counter uses counterapi.dev (workspace `kradassor`, counter `documents`). Create them once at counterapi.dev; until then the site shows its built-in numbers.
+The "documents created" counter is `count.php` (PHP, on the cPanel server). The number is stored in `~/kradassor_data/count.json`, outside `public_html`, so deploys never reset it.
 
 ## Updating the site
 Replace `index.html` (and any changed asset), commit, push to `main` — GitHub Pages republishes in about a minute.
