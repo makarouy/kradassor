@@ -6,7 +6,7 @@
 ---
 
 ## [1.5.1] – 2026-12-12 · Pinterest
-Commit: (ក្នុង commit នេះ)
+Commit: `ba9516b`
 - ⚙️ បន្ថែម Pinterest site verification (`<meta name="p:domain_verify">`) ដើម្បី Claim kradassor.com លើ Pinterest Business
 
 ## [1.5.0] – 2026-12-12 · ទំព័រសម្រាប់ក្រុមហ៊ុន
