@@ -858,7 +858,8 @@ table.soft{border-collapse:separate;border-spacing:0;overflow:hidden;padding:0}t
 
 </style>
 <style>.hero .rv{opacity:1}</style>
-<style>.hero .glow{top:-160px;bottom:-20%}</style>
+<style>.hero .glow{top:-160px!important;bottom:auto!important;height:max(1500px,170vh)}html.fw .hero .hw{visibility:hidden}</style>
+<script>document.documentElement.classList.add("fw")</script>
 </head>
 <body>
 
@@ -2173,7 +2174,7 @@ html:not(.has-qr) .dnud{display:none}
 <footer id="sfoot"></footer>
 <div class="fabs"><button type="button" class="fab msg" id="fabMsg" aria-label="Contact"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.4 2 2 6.1 2 11.7c0 2.9 1.2 5.5 3.2 7.3v3.5l3-1.7c1.2.3 2.4.5 3.8.5 5.6 0 10-4.1 10-9.7S17.6 2 12 2zm1 13-2.5-2.7L5.6 15l5.4-5.7 2.6 2.7 4.8-2.7z"/></svg></button><button type="button" class="fab top" id="fabTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button></div>
 
-<script>(function(){var H=innerHeight;document.querySelectorAll(".rv").forEach(function(e){if(e.getBoundingClientRect().top<H)e.classList.add("in","now")})})()</script>
+<script>(function(){var H=innerHeight;document.querySelectorAll(".rv").forEach(function(e){if(e.getBoundingClientRect().top<H)e.classList.add("in","now")});var d=document.documentElement,f=function(){d.classList.remove("fw")};try{Promise.all([document.fonts.load("700 16px 'Kantumruy Pro'","ក"),document.fonts.load("700 16px Archivo","A")]).then(f,f)}catch(e){f()}setTimeout(f,3000)})()</script>
 <script>(function(){var d=0;function go(){if(d)return;d=1;["/app.d1671fcce6.js"].concat(["https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js", "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"]).forEach(function(s){var e=document.createElement("script");e.src=s;e.async=false;document.body.appendChild(e)})}requestAnimationFrame(function(){var f=document.fonts&&document.fonts.ready;Promise.race([f||Promise.resolve(),new Promise(function(r){setTimeout(r,2500)})]).then(function(){setTimeout(go,0)})});setTimeout(go,3000)})()</script>
 </body>
 </html>

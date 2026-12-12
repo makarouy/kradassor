@@ -5,6 +5,12 @@
 
 ---
 
+## v1.7.3 — 2026-12-13
+### Layout shift (Google live test v1.7.2: 96 / 100 / 100 / 100, CLS 0.093)
+- Hero glow has a fixed top and height, so it never moves when the hero changes size.
+- Hero text and picture stay hidden until the Khmer and Latin UI fonts are loaded (max 3 s), so text never re-wraps on screen. No-JS visitors see it at once.
+- Simulated slow 4G + slow phone: first paint 0.6 s, hero ready 1.4 s, CLS 0.0001 (was 0.26).
+
 ## v1.7.2 — 2026-12-13
 ### Fixed
 - v1.7.1 shipped the font preloads without the `@font-face` rules, so the self-hosted Archivo / Kantumruy Pro were not used (pages fell back to system fonts). Rules restored; both fonts load from `/fonts/`.
