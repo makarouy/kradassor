@@ -2865,6 +2865,7 @@ $('#gtf').addEventListener('click',e=>{const b=e.target.closest('[data-gf]');if(
 $('#ggrid').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(!b)return;snap();S.tpl=b.dataset.pick;save();STEP=0;location.hash='cv'});
 new ResizeObserver(()=>{if(!$('#gallery').hidden)document.querySelectorAll('#ggrid .tv').forEach(v=>{const c=v.querySelector(':scope>.cvw');if(c)c.style.transform=`scale(${v.clientWidth/794})`})}).observe($('#ggrid'));
 function route(){
+ {const m=location.hash.match(/^#cv\/(.+)$/);if(m){const k=decodeURIComponent(m[1]);if(typeof TPL!=='undefined'&&TPL[k]){try{snap()}catch(e){}S.tpl=k;try{save()}catch(e){}STEP=0}location.replace('#cv');return}}
  const h=location.hash.slice(1),cv=h==='cv',gal=h==='templates',lt=/^(letter|cert|inv|rcpt|bcard|invite)(\/|$)/.test(h),inf=INFO.includes(h);document.documentElement.classList.toggle('on-cv',cv);$('#info').hidden=!inf;try{const m=$('#cpm');if(m)m.hidden=true}catch(e){}
  if(inf){['#home','#cvapp','#gallery','#letters'].forEach(x=>$(x).hidden=true);renderInfo(h);thPaint();mnPaint();window.scrollTo(0,0);seo(h);return}
  $('#home').hidden=cv||gal||lt;$('#cvapp').hidden=!cv;$('#gallery').hidden=!gal;$('#letters').hidden=!lt;

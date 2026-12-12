@@ -7,3 +7,4 @@ deployment:
     - /bin/cp index.html 404.html sw.js manifest.webmanifest robots.txt sitemap.xml og-image.jpg count.php $DEPLOYPATH
     - /bin/cp icon-192.png icon-512.png icon-maskable-512.png apple-touch-icon.png .htaccess $DEPLOYPATH
     - /bin/gzip -9 -n -c index.html > $DEPLOYPATH/index.html.gz
+    - /bin/cp -R pins $DEPLOYPATH

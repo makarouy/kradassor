@@ -5,6 +5,13 @@
 
 ---
 
+## [1.6.0] – 2026-12-12 · Pinterest Pins
+Commit: (ក្នុង commit នេះ)
+- ✨ Pin ៦៣៩ (1000×1500) សម្រាប់គំរូទាំងអស់: CV ១០០, លិខិត ៣៩, វិញ្ញាបនបត្រ ១០០, វិក្កយបត្រ ១០០, បង្កាន់ដៃ ១០០, កាតការងារ ១០០, លិខិតអញ្ជើញ ១០០ (`pins/img/`)
+- ✨ RSS feed ៧ សម្រាប់ Pinterest auto-publish (`pins/feed-*.xml`), មួយ feed មួយ Board
+- ✨ តំណផ្ទាល់ទៅគំរូ CV នីមួយៗ: `#cv/<ឈ្មោះគំរូ>`
+- ⚙️ `.cpanel.yml` ចម្លងថត `pins/` ទៅ public_html
+
 ## [1.5.1] – 2026-12-12 · Pinterest
 Commit: `ba9516b`
 - ⚙️ បន្ថែម Pinterest site verification (`<meta name="p:domain_verify">`) ដើម្បី Claim kradassor.com លើ Pinterest Business
