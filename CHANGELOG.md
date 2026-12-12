@@ -5,6 +5,12 @@
 
 ---
 
+## v1.7.2 — 2026-12-13
+### Fixed
+- v1.7.1 shipped the font preloads without the `@font-face` rules, so the self-hosted Archivo / Kantumruy Pro were not used (pages fell back to system fonts). Rules restored; both fonts load from `/fonts/`.
+### Speed
+- The app code now starts downloading once the fonts are in (max 2.5 s wait), so the big heading is final before the code arrives. Largest paint 2.4–2.6 s in every local run (was up to 5.3 s).
+
 ## v1.7.1 — 2026-12-13
 ### Speed (after Google's live test of v1.7.0: first paint 1.2 s, but largest paint 4.0 s and CLS 0.088)
 - UI fonts Archivo + Kantumruy Pro are now hosted on kradassor.com (`/fonts/`, from Fontsource, SIL Open Font License) and preloaded, instead of coming late from Google Fonts. The big heading no longer re-draws late.
