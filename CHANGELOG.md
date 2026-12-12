@@ -6,7 +6,7 @@
 ---
 
 ## [1.6.2] – 2026-12-12 · Google Tag Manager ថ្មី
-Commit: (ក្នុង commit នេះ)
+Commit: `b5a1a0d`
 - 🔧 ប្តូរ Google Tag Manager ពី `GTM-5BZ32XRS` ទៅ `GTM-KV56JX9C` (container ដែលប្រើសម្រាប់ GA4) – Consent Mode ដដែល
 
 ## [1.6.1] – 2026-12-12 · Telegram ៧ ថ្ងៃ
