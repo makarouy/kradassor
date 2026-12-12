@@ -50,7 +50,9 @@ foreach ($queue as $p) {
     if (!$path || strpos($path, realpath("$repo/telegram/media")) !== 0) { $log("$id: media not found"); continue; }
     $kind = isset($p['photo']) ? 'photo' : 'video';
     $f[$kind] = new CURLFile($path); $f['caption'] = $p['text'] ?? '';
-    if ($kind === 'video') $f['supports_streaming'] = 'true';
+    if ($kind === 'video') { $f['supports_streaming'] = 'true';
+      foreach (['width','height','duration'] as $k) if (!empty($p[$k])) $f[$k] = (string)$p[$k];
+      if (!empty($p['cover']) && ($c = realpath("$repo/" . $p['cover'])) && strpos($c, realpath("$repo/telegram/media")) === 0) { $f['thumbnail'] = new CURLFile($c); $f['cover'] = new CURLFile($c); } }
     [$ok, $msg] = tg($cfg['token'], $kind === 'photo' ? 'sendPhoto' : 'sendVideo', $f);
   } else {
     $f['text'] = $p['text'] ?? ''; $f['link_preview_options'] = json_encode(['is_disabled' => empty($p['preview'])]);
