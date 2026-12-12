@@ -930,7 +930,19 @@ $('#loadf').onchange=e=>{
 
 let dl=null;
 const fname=ext=>((S.p.name||'CV').trim().replace(/[^\p{L}\p{M}\p{N} _.-]/gu,'').replace(/\s+/g,'_')||'CV')+'_CV.'+ext;
+const IOSDEV=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+async function iosShare(name,data){
+ if(!IOSDEV||!navigator.share||!navigator.canShare||!(data instanceof Blob))return false;
+ let f;try{f=new File([data],name,{type:data.type||(/\.pdf$/i.test(name)?'application/pdf':/\.png$/i.test(name)?'image/png':'application/octet-stream')})}catch(e){return false}
+ try{if(!navigator.canShare({files:[f]}))return false}catch(e){return false}
+ const go=async()=>{try{await navigator.share({files:[f]});msg(t('m_saved')+name);try{bumpMade(name)}catch(e){}}catch(e){if(e&&e.name==='NotAllowedError')throw e}};
+ try{await go()}catch(e){await iosTap(name,go)}
+ return true}
+function iosTap(name,go){const km=U==='km';let b=document.getElementById('iosSave');if(b)b.remove();b=document.createElement('div');b.id='iosSave';b.setAttribute('role','dialog');b.setAttribute('aria-label',km?'រក្សាទុកឯកសារ':'Save file');
+ b.innerHTML='<div class="ios-card"><b>'+(km?'ឯកសាររបស់អ្នករួចរាល់ហើយ':'Your file is ready')+'</b><small>'+esc(name)+'</small><button type="button" class="pri" data-ios-go>'+(km?'រក្សាទុក ឬ ចែករំលែក':'Save or share')+'</button><button type="button" class="sb" data-ios-x>'+(km?'បិទ':'Close')+'</button></div>';
+ document.body.appendChild(b);return new Promise(res=>{b.querySelector('[data-ios-go]').onclick=()=>{b.remove();go().catch(()=>{}).then(res)};b.querySelector('[data-ios-x]').onclick=()=>{b.remove();res()}})}
 const saveFile=async(name,data)=>{
+ if(!dl&&await iosShare(name,data))return true;
  if(!dl){try{const blob=data instanceof Blob?data:new Blob([data],{type:/\.json$/i.test(name)?'application/json':'application/octet-stream'});const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);msg(t('m_saved')+name);try{bumpMade(name)}catch(e){}return true}catch(e){msg(t('m_nodl'));return false}}
  try{await dl.save({filename:name,data});msg(t('m_saved')+name);try{bumpMade(name)}catch(e){}return true}
  catch(err){msg(err&&err.code==='declined'?t('m_decl'):t('m_fail')+' ('+(err&&err.code||'error')+')');return false}

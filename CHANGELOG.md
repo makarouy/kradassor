@@ -5,6 +5,13 @@
 
 ---
 
+## v1.7.4 — 2026-12-13
+### Changed (Google live test of v1.7.3: CLS 0 but largest paint 4.3 s, Performance 83)
+- Hero no longer waits for the fonts (back to v1.7.2 behaviour, which scored 96 with largest paint 1.2 s). In Google's test only the glow caused the layout shift, so only the glow fix is kept (fixed top and height).
+- App code starts after the page `load` event plus one painted frame, so it never counts toward the first-screen timing.
+### Fixed
+- iPhone / iPad: tapping Download opened the PDF in Safari instead of saving it. Downloads now open the iOS share sheet (Save to Files, Print, Telegram…). If Safari needs one more tap after a long PDF build, a small "Your file is ready → Save or share" box appears (Khmer / English). Computers and Android download as before. The page stays open, so the thank-you / donation popup shows after the file is saved.
+
 ## v1.7.3 — 2026-12-13
 ### Layout shift (Google live test v1.7.2: 96 / 100 / 100 / 100, CLS 0.093)
 - Hero glow has a fixed top and height, so it never moves when the hero changes size.
