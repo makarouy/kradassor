@@ -5,6 +5,10 @@
 
 ---
 
+## [1.6.2] – 2026-12-12 · Google Tag Manager ថ្មី
+Commit: (ក្នុង commit នេះ)
+- 🔧 ប្តូរ Google Tag Manager ពី `GTM-5BZ32XRS` ទៅ `GTM-KV56JX9C` (container ដែលប្រើសម្រាប់ GA4) – Consent Mode ដដែល
+
 ## [1.6.1] – 2026-12-12 · Telegram ៧ ថ្ងៃ
 Commit: `6dbd52f`
 - ✨ កាលវិភាគផុស Telegram ៧ ថ្ងៃ (១៣–១៩ ធ្នូ ម៉ោង ១៩:០០): CV Intro, EP1–EP5, Clean White – វីដេអូ + Cover + Caption + ប៊ូតុង (`telegram/queue.json`, `telegram/media/d1–d7`)
