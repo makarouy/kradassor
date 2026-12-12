@@ -35,7 +35,15 @@ foreach ($queue as $p) {
   if ($at > $now) continue;                              // not yet
   if ($now - $at > 6 * 3600) { $sent[$id] = 'skipped-late'; $log("$id: more than 6h late, skipped"); continue; }
   $f = ['chat_id' => $cfg['chat'], 'parse_mode' => 'HTML'];
-  if (!empty($p['buttons'])) $f['reply_markup'] = json_encode(['inline_keyboard' => array_map(fn($b) => [['text' => $b['text'], 'url' => $b['url']]], $p['buttons'])]);
+  // Buttons: the item's own "buttons", else telegram/buttons.json. Each row is a list of {text,url}; "buttons":false turns them off.
+  $rows = array_key_exists('buttons', $p) ? $p['buttons'] : (json_decode(@file_get_contents("$repo/telegram/buttons.json"), true) ?: []);
+  if ($rows) {
+    $kb = [];
+    foreach ($rows as $row) { if (isset($row['url'])) $row = [$row]; $r = [];
+      foreach ($row as $b) if (!empty($b['text']) && preg_match('~^https://~', $b['url'] ?? '')) $r[] = ['text' => $b['text'], 'url' => $b['url']];
+      if ($r) $kb[] = $r; }
+    if ($kb) $f['reply_markup'] = json_encode(['inline_keyboard' => $kb], JSON_UNESCAPED_UNICODE);
+  }
   $media = $p['photo'] ?? $p['video'] ?? null;
   if ($media) {
     $path = realpath("$repo/" . $media);
