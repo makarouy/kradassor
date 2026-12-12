@@ -1,0 +1,22 @@
+{
+  "name": "ក្រដាសស · KradasSor",
+  "short_name": "ក្រដាសស",
+  "description": "Free CV, letter, certificate, invoice, receipt, business card and invitation maker in 17 languages.",
+  "lang": "km",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f0f10",
+  "theme_color": "#e4002b",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "CV", "url": "./#templates"},
+    {"name": "Invoice", "url": "./#inv"},
+    {"name": "Letters", "url": "./#letter"}
+  ]
+}
