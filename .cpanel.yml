@@ -9,3 +9,4 @@ deployment:
     - /bin/gzip -9 -n -c index.html > $DEPLOYPATH/index.html.gz
     - for f in app.*.js; do /bin/cp "$f" $DEPLOYPATH && /bin/gzip -9 -n -c "$f" > "$DEPLOYPATH/$f.gz"; done
     - /bin/cp -R pins $DEPLOYPATH
+    - /bin/cp -R fonts $DEPLOYPATH

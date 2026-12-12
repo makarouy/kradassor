@@ -40,3 +40,9 @@ ErrorDocument 404 /404.html
     Header append Vary Accept-Encoding
   </IfModule>
 </FilesMatch>
+<FilesMatch "\.woff2$">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "public, max-age=2592000"
+    Header set Access-Control-Allow-Origin "*"
+  </IfModule>
+</FilesMatch>

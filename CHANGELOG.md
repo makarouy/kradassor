@@ -5,6 +5,16 @@
 
 ---
 
+## v1.7.1 — 2026-12-13
+### Speed (after Google's live test of v1.7.0: first paint 1.2 s, but largest paint 4.0 s and CLS 0.088)
+- UI fonts Archivo + Kantumruy Pro are now hosted on kradassor.com (`/fonts/`, from Fontsource, SIL Open Font License) and preloaded, instead of coming late from Google Fonts. The big heading no longer re-draws late.
+- Hero glow anchored to a fixed top, so a font change cannot move it (CLS 0).
+- Spectral and Noto Serif Khmer (CV document fonts) still load from Google Fonts, after the first screen.
+### Accessibility
+- Home-page CV showcase rotates only designs whose header text passes contrast with the default red (Creative, Timeline, Center band and Pastel left out of the rotation; the templates themselves are unchanged).
+### Server
+- `.cpanel.yml` copies `fonts/`; `.htaccess` gives fonts a 30-day cache.
+
 ## v1.7.0 — 2026-12-12
 ### Speed (mobile Lighthouse 66–68 → 90–95 on the same test machine)
 - Program code moved out of index.html into `app.<hash>.js` (built by `split.py`). It loads after the first screen is painted; the PDF libraries load after it.

@@ -30,7 +30,9 @@ var s=document.createElement('script');s.async=true;s.src='https://www.googletag
 
 <meta name="claude:search" content="A bilingual Khmer and English document-making website with a home page that lists its tools: a working CV builder plus cards for certificates, invoices, receipts, business cards, official letters and invitations marked coming soon. The home page has a hero with stacked document mockups, a how-it-works strip, features and an FAQ. The CV builder is a guided step-by-step form with tips, four templates, sample portrait drawings, a live A4 preview and PDF download.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Kantumruy+Pro:wght@400;500;600;700&family=Spectral:wght@400;500;600;700&family=Noto+Serif+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="preload" href="/fonts/kantumruy-pro-khmer.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600;700&family=Noto+Serif+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f6f6f4,#0f0f10);--card:light-dark(#fff,#18181a);--ink:light-dark(#141414,#f1f1f1);--mut:light-dark(#6b6b6b,#a1a1a6);--line:light-dark(#e3e3df,#2b2b2e);--fld:light-dark(#fff,#111113);--red:#e4002b;--desk:light-dark(#e7e7e3,#1d1d20)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -855,6 +857,7 @@ table.soft{border-collapse:separate;border-spacing:0;overflow:hidden;padding:0}t
 
 </style>
 <style>.hero .rv{opacity:1}</style>
+<style>.hero .glow{top:-160px;bottom:-20%}</style>
 </head>
 <body>
 
@@ -2170,6 +2173,6 @@ html:not(.has-qr) .dnud{display:none}
 <div class="fabs"><button type="button" class="fab msg" id="fabMsg" aria-label="Contact"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.4 2 2 6.1 2 11.7c0 2.9 1.2 5.5 3.2 7.3v3.5l3-1.7c1.2.3 2.4.5 3.8.5 5.6 0 10-4.1 10-9.7S17.6 2 12 2zm1 13-2.5-2.7L5.6 15l5.4-5.7 2.6 2.7 4.8-2.7z"/></svg></button><button type="button" class="fab top" id="fabTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button></div>
 
 <script>(function(){var H=innerHeight;document.querySelectorAll(".rv").forEach(function(e){if(e.getBoundingClientRect().top<H)e.classList.add("in","now")})})()</script>
-<script>(function(){var d=0;function go(){if(d)return;d=1;["/app.ee7f6503ae.js"].concat(["https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js", "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"]).forEach(function(s){var e=document.createElement("script");e.src=s;e.async=false;document.body.appendChild(e)})}requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,400)})()</script>
+<script>(function(){var d=0;function go(){if(d)return;d=1;["/app.d1671fcce6.js"].concat(["https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js", "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"]).forEach(function(s){var e=document.createElement("script");e.src=s;e.async=false;document.body.appendChild(e)})}requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,400)})()</script>
 </body>
 </html>
