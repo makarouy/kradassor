@@ -4,7 +4,9 @@
 // POST /count.php?up=1   -> adds 1, returns {"count":N}
 // Data is kept outside public_html so it is never overwritten by a deploy.
 header('Content-Type: application/json; charset=utf-8');
-header('Cache-Control: no-store');
+header('Cache-Control: no-store, no-cache, must-revalidate, private');
+header('X-Accel-Expires: 0');
+header('Pragma: no-cache');
 header('X-Content-Type-Options: nosniff');
 
 $dir = dirname(__DIR__) . '/kradassor_data';

@@ -3213,7 +3213,7 @@ function paintMade(){const c=document.querySelector('#stats .live');if(!c)return
    Change CNT_API to your own workspace / counter if you set one up. */
 const CNT_API='/count.php';
 const cntNum=j=>{if(j==null)return null;if(typeof j==='number')return j;for(const k of ['up_count','count','value','total']){if(typeof j[k]==='number')return j[k]}if(j.data!=null)return cntNum(j.data);return null};
-async function cntFetch(up){try{const r=await fetch(CNT_API+(up?'?up=1':''),up?{method:'POST',cache:'no-store'}:{cache:'no-store'});if(!r.ok)return null;return cntNum(await r.json())}catch(e){return null}}
+async function cntFetch(up){try{const r=await fetch(CNT_API+(up?'?up=1':'?t='+Date.now()),up?{method:'POST',cache:'no-store'}:{cache:'no-store'});if(!r.ok)return null;return cntNum(await r.json())}catch(e){return null}}
 (async()=>{const d=await SDB();
  if(d){try{d.doc('stats/created').onSnapshot(s=>{const v=s.exists?s.data():null;MADE=v&&+v.n>=0?+v.n:0;paintMade()},()=>{})}catch(e){}return}
  if(/^https?:$/.test(location.protocol)&&!/claude\.ai|claudeusercontent/.test(location.hostname)){const n=await cntFetch(false);if(n!=null){MADE=n;paintMade()}}
