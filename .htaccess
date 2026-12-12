@@ -1,0 +1,13 @@
+# Force HTTPS and the bare domain
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://kradassor.com%{REQUEST_URI} [L,R=301]
+ErrorDocument 404 /404.html
+# Always fetch the newest page and service worker
+<FilesMatch "^(index\.html|sw\.js|manifest\.webmanifest)$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html application/javascript application/manifest+json text/xml
+</IfModule>

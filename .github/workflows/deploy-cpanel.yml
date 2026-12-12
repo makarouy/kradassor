@@ -1,0 +1,29 @@
+# Uploads the site to cPanel hosting (dpdatacenter.com) on every push to main.
+# Set these in GitHub: Settings > Secrets and variables > Actions
+#   FTP_SERVER    e.g. ftp.kradassor.com
+#   FTP_USERNAME  the cPanel FTP account
+#   FTP_PASSWORD  its password
+name: Deploy to cPanel
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get latest code
+        uses: actions/checkout@v4
+      - name: Upload changed files by FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: /public_html/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
+            .cpanel.yml
