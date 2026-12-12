@@ -9,6 +9,9 @@ RewriteRule ^ https://kradassor.com%{REQUEST_URI} [L,R=301]
 # Accept-Encoding from Apache, and every browser accepts gzip, so no header check here.
 RewriteCond %{DOCUMENT_ROOT}/index.html.gz -f
 RewriteRule ^(index\.html)?$ /index.html.gz [L,E=no-gzip:1]
+# Pre-compressed app code (app.<hash>.js.gz, made at deploy)
+RewriteCond %{DOCUMENT_ROOT}/$1.js.gz -f
+RewriteRule ^(app\.[0-9a-f]+)\.js$ /$1.js.gz [L,E=no-gzip:1]
 ErrorDocument 404 /404.html
 # Always fetch the newest page and service worker
 <FilesMatch "^(index\.html|sw\.js|manifest\.webmanifest)$">
@@ -23,5 +26,17 @@ ErrorDocument 404 /404.html
     Header set Content-Encoding gzip
     Header append Vary Accept-Encoding
     Header set Cache-Control "no-cache"
+  </IfModule>
+</FilesMatch>
+<FilesMatch "^app\.[0-9a-f]+\.js(\.gz)?$">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </IfModule>
+</FilesMatch>
+<FilesMatch "\.js\.gz$">
+  ForceType application/javascript
+  <IfModule mod_headers.c>
+    Header set Content-Encoding gzip
+    Header append Vary Accept-Encoding
   </IfModule>
 </FilesMatch>

@@ -5,6 +5,22 @@
 
 ---
 
+## v1.7.0 — 2026-12-12
+### Speed (mobile Lighthouse 66–68 → 90–95 on the same test machine)
+- Program code moved out of index.html into `app.<hash>.js` (built by `split.py`). It loads after the first screen is painted; the PDF libraries load after it.
+- Start-up render split into short steps (no single 500 ms task).
+- Elements already on screen skip the fade-in, so the first screen is complete at first paint.
+- Server: `app.<hash>.js` is pre-compressed at deploy (`.cpanel.yml`) and served gzip with a 1-year cache (`.htaccess`).
+- First paint 3.4 s → 1.0 s; largest paint 3.7–4.1 s → 1.1–1.7 s (simulated slow 4G).
+### Accessibility (91 → 100)
+- Cookie banner has an accessible name.
+- Small grey CV text #777 → #666 (contrast 4.5:1+), also on the employers proposal.
+- Footer and mobile-menu headings h4 → h3 (correct heading order).
+### Fixed
+- Letter gallery in German/Russian: long template names made the page wider than the phone screen. Names now wrap.
+### Tested
+- 17 languages × mobile/desktop × 16 pages: no errors, no overflow. All 7 document types download as PDF (km, en).
+
 ## v1.6.3 — 2026-12-12
 ### Removed
 - `.github/workflows/deploy-cpanel.yml` (unused FTP workflow; deploy is via cPanel Git + cron). No change to the website itself.
