@@ -5,6 +5,10 @@
 
 ---
 
+## [1.5.1] – 2026-12-12 · Pinterest
+Commit: (ក្នុង commit នេះ)
+- ⚙️ បន្ថែម Pinterest site verification (`<meta name="p:domain_verify">`) ដើម្បី Claim kradassor.com លើ Pinterest Business
+
 ## [1.5.0] – 2026-12-12 · ទំព័រសម្រាប់ក្រុមហ៊ុន
 Commit: `2a94d7a`, `0ee15cd`
 - ✨ ទំព័រ **សម្រាប់ក្រុមហ៊ុន** (`#hire`): ហេតុអ្វីផុសលើក្រដាសស, ដំណើរការ ៣ ជំហាន, តម្លៃប្រចាំខែ ៤ កញ្ចប់ + Enterprise, ទម្រង់ស្នើសុំផុសការងារ (ផ្ញើតាម Messenger), KHQR
