@@ -6,7 +6,7 @@
 ---
 
 ## [1.6.1] – 2026-12-12 · Telegram ៧ ថ្ងៃ
-Commit: (ក្នុង commit នេះ)
+Commit: `6dbd52f`
 - ✨ កាលវិភាគផុស Telegram ៧ ថ្ងៃ (១៣–១៩ ធ្នូ ម៉ោង ១៩:០០): CV Intro, EP1–EP5, Clean White – វីដេអូ + Cover + Caption + ប៊ូតុង (`telegram/queue.json`, `telegram/media/d1–d7`)
 
 ## [1.6.0] – 2026-12-12 · Pinterest Pins
