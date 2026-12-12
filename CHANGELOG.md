@@ -5,6 +5,10 @@
 
 ---
 
+## v1.6.3 — 2026-12-12
+### Removed
+- `.github/workflows/deploy-cpanel.yml` (unused FTP workflow; deploy is via cPanel Git + cron). No change to the website itself.
+
 ## [1.6.2] – 2026-12-12 · Google Tag Manager ថ្មី
 Commit: `b5a1a0d`
 - 🔧 ប្តូរ Google Tag Manager ពី `GTM-5BZ32XRS` ទៅ `GTM-KV56JX9C` (container ដែលប្រើសម្រាប់ GA4) – Consent Mode ដដែល
