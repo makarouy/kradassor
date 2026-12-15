@@ -1,348 +1,1020 @@
 [
-  {
-    "id": "2026-12-12-welcome",
-    "at": "2026-12-12T18:10:00+07:00",
-    "text": "👋 <b>សួស្តី! សូមស្វាគមន៍មកកាន់ Channel ផ្លូវការរបស់ ក្រដាសស</b>\n\n📄 បង្កើតឯកសារស្អាតៗ <b>ឥតគិតថ្លៃ</b>៖\n• ប្រវត្តិរូបសង្ខេប (CV)\n• លិខិត និងវិញ្ញាបនបត្រ\n• វិក្កយបត្រ និងបង្កាន់ដៃ\n• កាតការងារ និងលិខិតអញ្ជើញ\n\n✨ គំរូជាង ៦០០ · ១៧ ភាសា · មិនបាច់ចុះឈ្មោះ\n\n🔔 តាមដាន Channel នេះ ដើម្បីទទួលបានគន្លឹះធ្វើ CV និងព័ត៌មានថ្មីៗ!",
-    "video": "telegram/media/launch.mp4",
-    "width": 1080,
-    "height": 1920,
-    "duration": 32,
-    "cover": "telegram/media/launch_cover.jpg"
-  },
-  {
-    "id": "2026-12-13-d1",
-    "at": "2026-12-13T19:00:00+07:00",
-    "text": "📄 <b>CV ស្អាត ក្នុងរយៈពេលប៉ុន្មាននាទី</b>\n\nមិនចាំបាច់ចេះរចនា មិនចាំបាច់ Word។ ជ្រើសគំរូ បំពេញព័ត៌មាន ហើយទាញយកជា PDF ភ្លាមៗ។\n\n✅ គំរូ CV ១០០ ម៉ូដ\n✅ ប្រើបានលើទូរសព្ទ\n✅ ឥតគិតថ្លៃ មិនបាច់ចុះឈ្មោះ\n\n👇 ចុចប៊ូតុងខាងក្រោម ដើម្បីចាប់ផ្តើម",
-    "video": "telegram/media/d1.mp4",
-    "cover": "telegram/media/d1.jpg",
-    "width": 1080,
-    "height": 1920,
-    "duration": 32,
-    "buttons": [
-      [
-        {
-          "text": "📄 បង្កើត CV ឥតគិតថ្លៃ",
-          "url": "https://kradassor.com/#templates"
-        }
-      ],
-      [
-        {
-          "text": "📄 CV",
-          "url": "https://kradassor.com/#templates"
-        },
-        {
-          "text": "🧾 វិក្កយបត្រ",
-          "url": "https://kradassor.com/#inv"
-        },
-        {
-          "text": "💼 កាតការងារ",
-          "url": "https://kradassor.com/#bcard"
-        }
-      ],
-      [
-        {
-          "text": "📘 Facebook",
-          "url": "https://www.facebook.com/kradassor.kh"
-        },
-        {
-          "text": "▶️ YouTube",
-          "url": "https://www.youtube.com/@KradasSor"
-        }
-      ],
-      [
-        {
-          "text": "💝 គាំទ្រក្រដាសស",
-          "url": "https://kradassor.com/#donate"
-        }
-      ]
-    ]
-  },
-  {
-    "id": "2026-12-14-d2",
-    "at": "2026-12-14T19:00:00+07:00",
-    "text": "🎬 <b>EP1 · របៀបបង្កើត CV លើ ក្រដាសស</b>\n\nមើលពីជំហានដំបូងដល់ទាញយក PDF ក្នុងវីដេអូខ្លីមួយនេះ។\n\n💡 <b>គន្លឹះថ្ងៃនេះ:</b> ជ្រើសគំរូសាមញ្ញ និងច្បាស់ សម្រាប់ការងារការិយាល័យ ធនាគារ និងរដ្ឋបាល។",
-    "video": "telegram/media/d2.mp4",
-    "cover": "telegram/media/d2.jpg",
-    "width": 1080,
-    "height": 1920,
-    "duration": 39,
-    "buttons": [
-      [
-        {
-          "text": "▶️ សាកធ្វើតាម EP1",
-          "url": "https://kradassor.com/#templates"
-        }
-      ],
-      [
-        {
-          "text": "📄 CV",
-          "url": "https://kradassor.com/#templates"
-        },
-        {
-          "text": "🧾 វិក្កយបត្រ",
-          "url": "https://kradassor.com/#inv"
-        },
-        {
-          "text": "💼 កាតការងារ",
-          "url": "https://kradassor.com/#bcard"
-        }
-      ],
-      [
-        {
-          "text": "📘 Facebook",
-          "url": "https://www.facebook.com/kradassor.kh"
-        },
-        {
-          "text": "▶️ YouTube",
-          "url": "https://www.youtube.com/@KradasSor"
-        }
-      ],
-      [
-        {
-          "text": "💝 គាំទ្រក្រដាសស",
-          "url": "https://kradassor.com/#donate"
-        }
-      ]
-    ]
-  },
-  {
-    "id": "2026-12-15-d3",
-    "at": "2026-12-15T19:00:00+07:00",
-    "text": "🎬 <b>EP2 · ព័ត៌មានផ្ទាល់ខ្លួន និងរូបថត</b>\n\nផ្នែកដំបូងនៃ CV គឺសំខាន់បំផុត ព្រោះក្រុមហ៊ុនមើលវាមុនគេ។\n\n💡 <b>គន្លឹះថ្ងៃនេះ:</b> ប្រើអ៊ីមែលដែលមានឈ្មោះរបស់អ្នក និងរូបថតផ្ទៃស ស្លៀកពាក់សមរម្យ។ ជៀសវាងរូបថតសែលហ្វី។",
-    "video": "telegram/media/d3.mp4",
-    "cover": "telegram/media/d3.jpg",
-    "width": 1080,
-    "height": 1920,
-    "duration": 33,
-    "buttons": [
-      [
-        {
-          "text": "📸 បំពេញព័ត៌មាន CV",
-          "url": "https://kradassor.com/#templates"
-        }
-      ],
-      [
-        {
-          "text": "📄 CV",
-          "url": "https://kradassor.com/#templates"
-        },
-        {
-          "text": "🧾 វិក្កយបត្រ",
-          "url": "https://kradassor.com/#inv"
-        },
-        {
-          "text": "💼 កាតការងារ",
-          "url": "https://kradassor.com/#bcard"
-        }
-      ],
-      [
-        {
-          "text": "📘 Facebook",
-          "url": "https://www.facebook.com/kradassor.kh"
-        },
-        {
-          "text": "▶️ YouTube",
-          "url": "https://www.youtube.com/@KradasSor"
-        }
-      ],
-      [
-        {
-          "text": "💝 គាំទ្រក្រដាសស",
-          "url": "https://kradassor.com/#donate"
-        }
-      ]
-    ]
-  },
-  {
-    "id": "2026-12-16-d4",
-    "at": "2026-12-16T19:00:00+07:00",
-    "text": "🎬 <b>EP3 · CV មាន ១១ ផ្នែក</b>\n\nបទពិសោធន៍ការងារ ការសិក្សា ជំនាញ ភាសា… បំពេញម្តងមួយៗ ងាយៗ។\n\n💡 <b>គន្លឹះថ្ងៃនេះ:</b> ក្នុងផ្នែកការងារ សរសេរលទ្ធផលដែលអ្នកសម្រេចបាន មិនមែនគ្រាន់តែភារកិច្ចប៉ុណ្ណោះទេ។ ឧទាហរណ៍៖ «បង្កើនការលក់ ២០%»។",
-    "video": "telegram/media/d4.mp4",
-    "cover": "telegram/media/d4.jpg",
-    "width": 1080,
-    "height": 1920,
-    "duration": 32,
-    "buttons": [
-      [
-        {
-          "text": "✍️ បំពេញ CV ទាំង ១១ ផ្នែក",
-          "url": "https://kradassor.com/#templates"
-        }
-      ],
-      [
-        {
-          "text": "📄 CV",
-          "url": "https://kradassor.com/#templates"
-        },
-        {
-          "text": "🧾 វិក្កយបត្រ",
-          "url": "https://kradassor.com/#inv"
-        },
-        {
-          "text": "💼 កាតការងារ",
-          "url": "https://kradassor.com/#bcard"
-        }
-      ],
-      [
-        {
-          "text": "📘 Facebook",
-          "url": "https://www.facebook.com/kradassor.kh"
-        },
-        {
-          "text": "▶️ YouTube",
-          "url": "https://www.youtube.com/@KradasSor"
-        }
-      ],
-      [
-        {
-          "text": "💝 គាំទ្រក្រដាសស",
-          "url": "https://kradassor.com/#donate"
-        }
-      ]
-    ]
-  },
-  {
-    "id": "2026-12-17-d5",
-    "at": "2026-12-17T19:00:00+07:00",
-    "text": "🎬 <b>EP4 · ប្តូរម៉ូដ CV ហើយទាញយក PDF</b>\n\nចង់ឲ្យ CV ប្លែកជាងគេ? ប្តូរគំរូ និងពណ៌បានគ្រប់ពេល ដោយព័ត៌មានមិនបាត់។\n\n💡 <b>គន្លឹះថ្ងៃនេះ:</b> ផ្ញើ CV ជា PDF ជានិច្ច ដើម្បីកុំឲ្យពុម្ពអក្សរខ្មែរខូច ពេលក្រុមហ៊ុនបើកមើល។",
-    "video": "telegram/media/d5.mp4",
-    "cover": "telegram/media/d5.jpg",
-    "width": 1080,
-    "height": 1920,
-    "duration": 33,
-    "buttons": [
-      [
-        {
-          "text": "🎨 ប្តូរម៉ូដ CV",
-          "url": "https://kradassor.com/#templates"
-        }
-      ],
-      [
-        {
-          "text": "📄 CV",
-          "url": "https://kradassor.com/#templates"
-        },
-        {
-          "text": "🧾 វិក្កយបត្រ",
-          "url": "https://kradassor.com/#inv"
-        },
-        {
-          "text": "💼 កាតការងារ",
-          "url": "https://kradassor.com/#bcard"
-        }
-      ],
-      [
-        {
-          "text": "📘 Facebook",
-          "url": "https://www.facebook.com/kradassor.kh"
-        },
-        {
-          "text": "▶️ YouTube",
-          "url": "https://www.youtube.com/@KradasSor"
-        }
-      ],
-      [
-        {
-          "text": "💝 គាំទ្រក្រដាសស",
-          "url": "https://kradassor.com/#donate"
-        }
-      ]
-    ]
-  },
-  {
-    "id": "2026-12-18-d6",
-    "at": "2026-12-18T19:00:00+07:00",
-    "text": "🎬 <b>EP5 · គន្លឹះ ៥ យ៉ាង ធ្វើ CV ឲ្យក្រុមហ៊ុនចាប់អារម្មណ៍</b>\n\n១. ខ្លី និងច្បាស់ ត្រឹម ១ ទៅ ២ ទំព័រ\n២. កែ CV តាមការងារនីមួយៗ\n៣. ពិនិត្យអក្ខរាវិរុទ្ធ\n៤. ដាក់ព័ត៌មានទំនាក់ទំនងត្រឹមត្រូវ\n៥. ផ្ញើជា PDF\n\n💾 រក្សាទុកសារនេះ ទុកមើលពេលធ្វើ CV!",
-    "video": "telegram/media/d6.mp4",
-    "cover": "telegram/media/d6.jpg",
-    "width": 1080,
-    "height": 1920,
-    "duration": 34,
-    "buttons": [
-      [
-        {
-          "text": "🚀 ធ្វើ CV តាមគន្លឹះទាំង ៥",
-          "url": "https://kradassor.com/#templates"
-        }
-      ],
-      [
-        {
-          "text": "📄 CV",
-          "url": "https://kradassor.com/#templates"
-        },
-        {
-          "text": "🧾 វិក្កយបត្រ",
-          "url": "https://kradassor.com/#inv"
-        },
-        {
-          "text": "💼 កាតការងារ",
-          "url": "https://kradassor.com/#bcard"
-        }
-      ],
-      [
-        {
-          "text": "📘 Facebook",
-          "url": "https://www.facebook.com/kradassor.kh"
-        },
-        {
-          "text": "▶️ YouTube",
-          "url": "https://www.youtube.com/@KradasSor"
-        }
-      ],
-      [
-        {
-          "text": "💝 គាំទ្រក្រដាសស",
-          "url": "https://kradassor.com/#donate"
-        }
-      ]
-    ]
-  },
-  {
-    "id": "2026-12-19-d7",
-    "at": "2026-12-19T19:00:00+07:00",
-    "text": "🎓 <b>ទើបរៀនចប់ ហើយមិនដឹងចាប់ផ្តើមធ្វើ CV ពីណា?</b>\n\nក្រដាសស ធ្វើឲ្យការបង្កើត CV ងាយ ដូចការបំពេញទម្រង់មួយ។\n\nក្រៅពី CV អ្នកក៏អាចបង្កើត លិខិតដាក់ពាក្យ វិញ្ញាបនបត្រ វិក្កយបត្រ និងកាតការងារ ឥតគិតថ្លៃដែរ។\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
-    "video": "telegram/media/d7.mp4",
-    "cover": "telegram/media/d7.jpg",
-    "width": 1080,
-    "height": 1920,
-    "duration": 35,
-    "buttons": [
-      [
-        {
-          "text": "🎓 ចាប់ផ្តើមធ្វើ CV ដំបូង",
-          "url": "https://kradassor.com/#templates"
-        }
-      ],
-      [
-        {
-          "text": "📄 CV",
-          "url": "https://kradassor.com/#templates"
-        },
-        {
-          "text": "🧾 វិក្កយបត្រ",
-          "url": "https://kradassor.com/#inv"
-        },
-        {
-          "text": "💼 កាតការងារ",
-          "url": "https://kradassor.com/#bcard"
-        }
-      ],
-      [
-        {
-          "text": "📘 Facebook",
-          "url": "https://www.facebook.com/kradassor.kh"
-        },
-        {
-          "text": "▶️ YouTube",
-          "url": "https://www.youtube.com/@KradasSor"
-        }
-      ],
-      [
-        {
-          "text": "💝 គាំទ្រក្រដាសស",
-          "url": "https://kradassor.com/#donate"
-        }
-      ]
-    ]
-  }
+ {
+  "id": "2026-12-12-welcome",
+  "at": "2026-12-12T18:10:00+07:00",
+  "text": "👋 <b>សួស្តី! សូមស្វាគមន៍មកកាន់ Channel ផ្លូវការរបស់ ក្រដាសស</b>\n\n📄 បង្កើតឯកសារស្អាតៗ <b>ឥតគិតថ្លៃ</b>៖\n• ប្រវត្តិរូបសង្ខេប (CV)\n• លិខិត និងវិញ្ញាបនបត្រ\n• វិក្កយបត្រ និងបង្កាន់ដៃ\n• កាតការងារ និងលិខិតអញ្ជើញ\n\n✨ គំរូជាង ៦០០ · ១៧ ភាសា · មិនបាច់ចុះឈ្មោះ\n\n🔔 តាមដាន Channel នេះ ដើម្បីទទួលបានគន្លឹះធ្វើ CV និងព័ត៌មានថ្មីៗ!",
+  "video": "telegram/media/launch.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 32,
+  "cover": "telegram/media/launch_cover.jpg"
+ },
+ {
+  "id": "2026-12-13-d1",
+  "at": "2026-12-13T19:00:00+07:00",
+  "text": "📄 <b>CV ស្អាត ក្នុងរយៈពេលប៉ុន្មាននាទី</b>\n\nមិនចាំបាច់ចេះរចនា មិនចាំបាច់ Word។ ជ្រើសគំរូ បំពេញព័ត៌មាន ហើយទាញយកជា PDF ភ្លាមៗ។\n\n✅ គំរូ CV ១០០ ម៉ូដ\n✅ ប្រើបានលើទូរសព្ទ\n✅ ឥតគិតថ្លៃ មិនបាច់ចុះឈ្មោះ\n\n👇 ចុចប៊ូតុងខាងក្រោម ដើម្បីចាប់ផ្តើម",
+  "video": "telegram/media/d1.mp4",
+  "cover": "telegram/media/d1.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 32,
+  "buttons": [
+   [
+    {
+     "text": "📄 បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "🧾 វិក្កយបត្រ",
+     "url": "https://kradassor.com/#inv"
+    },
+    {
+     "text": "💼 កាតការងារ",
+     "url": "https://kradassor.com/#bcard"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-14-d2",
+  "at": "2026-12-14T19:00:00+07:00",
+  "text": "🎬 <b>EP1 · របៀបបង្កើត CV លើ ក្រដាសស</b>\n\nមើលពីជំហានដំបូងដល់ទាញយក PDF ក្នុងវីដេអូខ្លីមួយនេះ។\n\n💡 <b>គន្លឹះថ្ងៃនេះ:</b> ជ្រើសគំរូសាមញ្ញ និងច្បាស់ សម្រាប់ការងារការិយាល័យ ធនាគារ និងរដ្ឋបាល។",
+  "video": "telegram/media/d2.mp4",
+  "cover": "telegram/media/d2.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 39,
+  "buttons": [
+   [
+    {
+     "text": "▶️ សាកធ្វើតាម EP1",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "🧾 វិក្កយបត្រ",
+     "url": "https://kradassor.com/#inv"
+    },
+    {
+     "text": "💼 កាតការងារ",
+     "url": "https://kradassor.com/#bcard"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-15-d3",
+  "at": "2026-12-15T19:00:00+07:00",
+  "text": "🎬 <b>EP2 · ព័ត៌មានផ្ទាល់ខ្លួន និងរូបថត</b>\n\nផ្នែកដំបូងនៃ CV គឺសំខាន់បំផុត ព្រោះក្រុមហ៊ុនមើលវាមុនគេ។\n\n💡 <b>គន្លឹះថ្ងៃនេះ:</b> ប្រើអ៊ីមែលដែលមានឈ្មោះរបស់អ្នក និងរូបថតផ្ទៃស ស្លៀកពាក់សមរម្យ។ ជៀសវាងរូបថតសែលហ្វី។",
+  "video": "telegram/media/d3.mp4",
+  "cover": "telegram/media/d3.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 33,
+  "buttons": [
+   [
+    {
+     "text": "📸 បំពេញព័ត៌មាន CV",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "🧾 វិក្កយបត្រ",
+     "url": "https://kradassor.com/#inv"
+    },
+    {
+     "text": "💼 កាតការងារ",
+     "url": "https://kradassor.com/#bcard"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-16-d4",
+  "at": "2026-12-16T19:00:00+07:00",
+  "text": "🎬 <b>EP3 · CV មាន ១១ ផ្នែក</b>\n\nបទពិសោធន៍ការងារ ការសិក្សា ជំនាញ ភាសា… បំពេញម្តងមួយៗ ងាយៗ។\n\n💡 <b>គន្លឹះថ្ងៃនេះ:</b> ក្នុងផ្នែកការងារ សរសេរលទ្ធផលដែលអ្នកសម្រេចបាន មិនមែនគ្រាន់តែភារកិច្ចប៉ុណ្ណោះទេ។ ឧទាហរណ៍៖ «បង្កើនការលក់ ២០%»។",
+  "video": "telegram/media/d4.mp4",
+  "cover": "telegram/media/d4.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 32,
+  "buttons": [
+   [
+    {
+     "text": "✍️ បំពេញ CV ទាំង ១១ ផ្នែក",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "🧾 វិក្កយបត្រ",
+     "url": "https://kradassor.com/#inv"
+    },
+    {
+     "text": "💼 កាតការងារ",
+     "url": "https://kradassor.com/#bcard"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-17-d5",
+  "at": "2026-12-17T19:00:00+07:00",
+  "text": "🎬 <b>EP4 · ប្តូរម៉ូដ CV ហើយទាញយក PDF</b>\n\nចង់ឲ្យ CV ប្លែកជាងគេ? ប្តូរគំរូ និងពណ៌បានគ្រប់ពេល ដោយព័ត៌មានមិនបាត់។\n\n💡 <b>គន្លឹះថ្ងៃនេះ:</b> ផ្ញើ CV ជា PDF ជានិច្ច ដើម្បីកុំឲ្យពុម្ពអក្សរខ្មែរខូច ពេលក្រុមហ៊ុនបើកមើល។",
+  "video": "telegram/media/d5.mp4",
+  "cover": "telegram/media/d5.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 33,
+  "buttons": [
+   [
+    {
+     "text": "🎨 ប្តូរម៉ូដ CV",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "🧾 វិក្កយបត្រ",
+     "url": "https://kradassor.com/#inv"
+    },
+    {
+     "text": "💼 កាតការងារ",
+     "url": "https://kradassor.com/#bcard"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-18-d6",
+  "at": "2026-12-18T19:00:00+07:00",
+  "text": "🎬 <b>EP5 · គន្លឹះ ៥ យ៉ាង ធ្វើ CV ឲ្យក្រុមហ៊ុនចាប់អារម្មណ៍</b>\n\n១. ខ្លី និងច្បាស់ ត្រឹម ១ ទៅ ២ ទំព័រ\n២. កែ CV តាមការងារនីមួយៗ\n៣. ពិនិត្យអក្ខរាវិរុទ្ធ\n៤. ដាក់ព័ត៌មានទំនាក់ទំនងត្រឹមត្រូវ\n៥. ផ្ញើជា PDF\n\n💾 រក្សាទុកសារនេះ ទុកមើលពេលធ្វើ CV!",
+  "video": "telegram/media/d6.mp4",
+  "cover": "telegram/media/d6.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 34,
+  "buttons": [
+   [
+    {
+     "text": "🚀 ធ្វើ CV តាមគន្លឹះទាំង ៥",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "🧾 វិក្កយបត្រ",
+     "url": "https://kradassor.com/#inv"
+    },
+    {
+     "text": "💼 កាតការងារ",
+     "url": "https://kradassor.com/#bcard"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-19-d7",
+  "at": "2026-12-19T19:00:00+07:00",
+  "text": "🎓 <b>ទើបរៀនចប់ ហើយមិនដឹងចាប់ផ្តើមធ្វើ CV ពីណា?</b>\n\nក្រដាសស ធ្វើឲ្យការបង្កើត CV ងាយ ដូចការបំពេញទម្រង់មួយ។\n\nក្រៅពី CV អ្នកក៏អាចបង្កើត លិខិតដាក់ពាក្យ វិញ្ញាបនបត្រ វិក្កយបត្រ និងកាតការងារ ឥតគិតថ្លៃដែរ។\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/d7.mp4",
+  "cover": "telegram/media/d7.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 35,
+  "buttons": [
+   [
+    {
+     "text": "🎓 ចាប់ផ្តើមធ្វើ CV ដំបូង",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "🧾 វិក្កយបត្រ",
+     "url": "https://kradassor.com/#inv"
+    },
+    {
+     "text": "💼 កាតការងារ",
+     "url": "https://kradassor.com/#bcard"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-20-s2v1",
+  "at": "2026-12-20T19:00:00+07:00",
+  "text": "<b>✨ បង្កើត CV ស្អាតៗ ឥតគិតថ្លៃ ១០០% នៅ kradassor.com</b>\n\n✅ មិនបង់ប្រាក់\n✅ មិនចាំបាច់ចុះឈ្មោះ\n✅ គ្មានទឹកសម្គាល់លើឯកសារ\n✅ គំរូ CV ១០០ ម៉ូដ\n✅ ទាញយកជា PDF ផ្ញើទៅក្រុមហ៊ុនបានភ្លាម\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v1.mp4",
+  "cover": "telegram/media/s2v1.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 31,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-21-s2v2",
+  "at": "2026-12-21T19:00:00+07:00",
+  "text": "<b>📱 គ្មានកុំព្យូទ័រ ក៏ធ្វើ CV បាន! បង្កើតលើទូរសព្ទ ឥតគិតថ្លៃ</b>\n\n① បើក kradassor.com (មិនចាំបាច់ដំឡើងកម្មវិធី)\n② ជ្រើសគំរូ CV\n③ បំពេញឈ្មោះ ការសិក្សា និងបទពិសោធន៍\n④ ទាញយកជា PDF ផ្ញើតាម Telegram បានភ្លាម ✅\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v2.mp4",
+  "cover": "telegram/media/s2v2.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 29,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-22-s2v3",
+  "at": "2026-12-22T19:00:00+07:00",
+  "text": "<b>🇰🇭🇬🇧 CV ភាសាខ្មែរ ឬអង់គ្លេស? បង្កើតបានទាំងពីរ ឥតគិតថ្លៃ!</b>\n\n✅ ចុចតែម្ដង ប្ដូរ CV ពីភាសាខ្មែរ ទៅភាសាអង់គ្លេស\n✅ មានសរុប ១៧ ភាសា\n✅ ទាញយកជា PDF ឥតគិតថ្លៃ\n✅ មិនចាំបាច់ចុះឈ្មោះ\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v3.mp4",
+  "cover": "telegram/media/s2v3.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 29,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-23-s2v4",
+  "at": "2026-12-23T19:00:00+07:00",
+  "text": "<b>🎨 គំរូ CV ១០០ ម៉ូដ ឥតគិតថ្លៃ នៅ kradassor.com</b>\n\n🏦 ធនាគារ និងការិយាល័យ → ម៉ូដសាមញ្ញ ស្អាតបាត\n🎨 ការងារច្នៃប្រឌិត និងទីផ្សារ → ម៉ូដពណ៌ទាក់ទាញ\n🌈 ចូលចិត្តពណ៌ណា ក៏ប្ដូរបានតាមចិត្ត\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v4.mp4",
+  "cover": "telegram/media/s2v4.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 24,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-24-s2v5",
+  "at": "2026-12-24T19:00:00+07:00",
+  "text": "<b>🎓 ទើបរៀនចប់ ហើយមិនដឹងធ្វើ CV ដំបូងយ៉ាងម៉េច?</b>\n\nនៅ kradassor.com៖\n✅ មានគំរូ និងឧទាហរណ៍រួចស្រាប់ គ្រាន់តែប្ដូរជាព័ត៌មានរបស់អ្នក\n✅ បំពេញការសិក្សា ជំនាញ និងសកម្មភាពស្ម័គ្រចិត្ត\n✅ ទាញយកជា PDF រួចដាក់ពាក្យការងារបានភ្លាម\n\nឥតគិតថ្លៃ · មិនចាំបាច់ចុះឈ្មោះ\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v5.mp4",
+  "cover": "telegram/media/s2v5.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 26,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-25-s2v6",
+  "at": "2026-12-25T19:00:00+07:00",
+  "text": "<b>📸 ចង់បាន CV ដែលមើលទៅជារបស់អ្នកផ្ទាល់?</b>\n\n✅ ដាក់រូបថតរបស់អ្នក\n✅ ជ្រើសពណ៌ណាក៏បាន\n🔒 ព័ត៌មានរបស់អ្នក រក្សាទុកតែក្នុងឧបករណ៍របស់អ្នកប៉ុណ្ណោះ\n✅ ទាញយកជា PDF ឥតគិតថ្លៃ គ្មានទឹកសម្គាល់\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v6.mp4",
+  "cover": "telegram/media/s2v6.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 24,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-26-s2v7",
+  "at": "2026-12-26T19:00:00+07:00",
+  "text": "<b>📄 kradassor.com មិនមែនមានតែ CV ទេ! មានឯកសារ ៧ ប្រភេទ ឥតគិតថ្លៃ</b>\n\n📄 CV\n✉️ លិខិត\n🎓 វិញ្ញាបនបត្រ\n🧾 វិក្កយបត្រ\n🧾 បង្កាន់ដៃ\n💼 កាតការងារ\n💌 សំបុត្រអញ្ជើញ\n\nជ្រើសគំរូ → បំពេញព័ត៌មាន → ទាញយកជា PDF\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v7.mp4",
+  "cover": "telegram/media/s2v7.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 24,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-27-s2v8",
+  "at": "2026-12-27T19:00:00+07:00",
+  "text": "<b>⚡ វាយព័ត៌មាន ហើយឃើញ CV របស់អ្នកភ្លាមៗ!</b>\n\n① វាយឈ្មោះ មុខតំណែង និងលេខទូរសព្ទ\n② CV ប្ដូរភ្លាមៗ ពេលអ្នកវាយ\n③ ពេញចិត្ត ចុចទាញយកជា PDF ✅\n\nឥតគិតថ្លៃ · គ្មានទឹកសម្គាល់\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v8.mp4",
+  "cover": "telegram/media/s2v8.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 26,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-28-s2v9",
+  "at": "2026-12-28T19:00:00+07:00",
+  "text": "<b>💾 ធ្វើ CV មិនទាន់រួច ឬចង់កែពេលក្រោយ? ព័ត៌មានរបស់អ្នកនៅដដែល!</b>\n\n✅ រក្សាទុកដោយស្វ័យប្រវត្តិ ក្នុងឧបករណ៍របស់អ្នក\n✅ មិនចាំបាច់ចុះឈ្មោះ\n✅ ត្រឡប់មកវិញពេលណាក៏បាន កែព័ត៌មាន ប្ដូរម៉ូដ\n✅ ទាញយក PDF ថ្មីម្ដងទៀត ឥតគិតថ្លៃ\n\n💡 ចូលពីទូរសព្ទ ឬកុំព្យូទ័រដដែល ដើម្បីឃើញព័ត៌មានចាស់\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v9.mp4",
+  "cover": "telegram/media/s2v9.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 27,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-29-s2v10",
+  "at": "2026-12-29T19:00:00+07:00",
+  "text": "<b>💡 មិនដឹងសរសេរអ្វីក្នុង CV? kradassor.com មានគន្លឹះណែនាំស្រាប់ ឥតគិតថ្លៃ</b>\n\nប្រអប់នីមួយៗ មានគន្លឹះប្រាប់ ឧទាហរណ៍៖\n• ចាប់ផ្ដើមពីការងារថ្មីបំផុត\n• ដាក់លេខបើអាច (ឧ. បង្កើនការលក់ ២០%)\n\nមិនទាន់មានការងារ? ដាក់កម្មសិក្សា ការងារស្ម័គ្រចិត្ត ឬវគ្គបណ្ដុះបណ្ដាលខ្លីៗ\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v10.mp4",
+  "cover": "telegram/media/s2v10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 31,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-30-s2v11",
+  "at": "2026-12-30T19:00:00+07:00",
+  "text": "<b>🏠 មិនបាច់ចំណាយលុយ ទៅហាងធ្វើ CV ទៀតទេ!</b>\n\nនៅ kradassor.com អ្នកធ្វើខ្លួនឯងបាន៖\n✅ នៅផ្ទះ ពេលណាក៏បាន\n✅ លើទូរសព្ទ ឬកុំព្យូទ័រ\n✅ គំរូស្អាតៗ ១០០ ម៉ូដ\n✅ ទាញយកជា PDF ឥតគិតថ្លៃ គ្មានទឹកសម្គាល់\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v11.mp4",
+  "cover": "telegram/media/s2v11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 28,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-31-s2v12",
+  "at": "2026-12-31T19:00:00+07:00",
+  "text": "<b>🖨️ ត្រូវការ CV ជាក្រដាស យកទៅសម្ភាសន៍?</b>\n\n✅ ទាញយកជា PDF មិនរត់ទម្រង់ ពេលបើកលើទូរសព្ទ ឬកុំព្យូទ័រផ្សេង\n✅ បោះពុម្ពលើក្រដាស A4 បានស្អាត\n✅ ឬផ្ញើតាមអ៊ីមែល និង Telegram\n\nឥតគិតថ្លៃ · គ្មានទឹកសម្គាល់\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v12.mp4",
+  "cover": "telegram/media/s2v12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 30,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2027-01-01-s2v13",
+  "at": "2027-01-01T19:00:00+07:00",
+  "text": "<b>👩‍💼 ធ្វើការផ្នែកអ្វីក៏ដោយ មានគំរូ CV សមនឹងអ្នក ឥតគិតថ្លៃ!</b>\n\n💻 បច្ចេកវិទ្យា · វិស្វកម្ម\n🛍️ លក់ · សេវាកម្ម\n📚 គ្រូបង្រៀន · ការិយាល័យ\n\nគំរូ CV ១០០ ម៉ូដ នៅ kradassor.com\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v13.mp4",
+  "cover": "telegram/media/s2v13.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 22,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "2027-01-02-s2v14",
+  "at": "2027-01-02T19:00:00+07:00",
+  "text": "<b>🎉 ឆ្នាំថ្មី ការងារថ្មី! ចាប់ផ្ដើមពី CV ថ្មី</b>\n\n① ជ្រើសម៉ូដ CV ថ្មី ពី ១០០ ម៉ូដ\n② បន្ថែមបទពិសោធន៍ និងជំនាញ ដែលទទួលបានក្នុងឆ្នាំនេះ\n③ ទាញយកជា PDF ✅\n\nឥតគិតថ្លៃ · kradassor.com\n\n📤 ចែករំលែកទៅមិត្តភក្តិដែលកំពុងរកការងារ!",
+  "video": "telegram/media/s2v14.mp4",
+  "cover": "telegram/media/s2v14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "duration": 26,
+  "buttons": [
+   [
+    {
+     "text": "✨ បង្កើត CV ឥតគិតថ្លៃ",
+     "url": "https://kradassor.com/#templates"
+    }
+   ],
+   [
+    {
+     "text": "📄 CV",
+     "url": "https://kradassor.com/#templates"
+    },
+    {
+     "text": "✉️ លិខិត",
+     "url": "https://kradassor.com/#letter"
+    },
+    {
+     "text": "🎓 វិញ្ញាបនបត្រ",
+     "url": "https://kradassor.com/#cert"
+    }
+   ],
+   [
+    {
+     "text": "📘 Facebook",
+     "url": "https://www.facebook.com/kradassor.kh"
+    },
+    {
+     "text": "▶️ YouTube",
+     "url": "https://www.youtube.com/@KradasSor"
+    }
+   ],
+   [
+    {
+     "text": "💝 គាំទ្រក្រដាសស",
+     "url": "https://kradassor.com/#donate"
+    }
+   ]
+  ]
+ }
 ]

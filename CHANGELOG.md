@@ -5,6 +5,12 @@
 
 ---
 
+## Telegram content — 2026-12-16 (website unchanged, still v1.7.4)
+### ⚙️ Telegram auto-posts
+- Added 14 «Create a CV for free» videos (`telegram/media/s2v1–14`), posted daily at 19:00 from 20 Dec 2026 to 2 Jan 2027 (`telegram/queue.json`).
+- Removed already-posted media (`launch.mp4`, `launch_cover.jpg`, `d1–d3`) to save disk space on the server. Their queue entries stay; they are marked as sent and are not posted again.
+- Telegram media lives only in `~/repositories`, never in `public_html`, so it does not affect website speed.
+
 ## v1.7.4 — 2026-12-13
 ### Changed (Google live test of v1.7.3: CLS 0 but largest paint 4.3 s, Performance 83)
 - Hero no longer waits for the fonts (back to v1.7.2 behaviour, which scored 96 with largest paint 1.2 s). In Google's test only the glow caused the layout shift, so only the glow fix is kept (fixed top and height).
