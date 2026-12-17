@@ -5,6 +5,13 @@
 
 ---
 
+## v1.7.7 — 2026-12-17 · Bing SEO fixes
+### 🐞 Fixed (Bing Webmaster Tools → URL Inspection)
+- **More than one h1 tag (4)**: the site name in the header of each section used `<h1>`. It is now `<strong class="bh1">` with the same look, and the homepage's main heading («បង្កើត … ក្នុងរយៈពេលប៉ុន្មាននាទី») is the page's single `<h1>`.
+- **Meta description too long (169 characters)**: shortened to 150 characters (same meaning) in the description, Open Graph, Twitter and structured data.
+### ℹ️ Left as is
+- **HTML size is too long** (notice only): about 200 KB of the 242 KB page is CSS kept inside the page so the first screen paints without waiting for another file. Sent compressed (gzip), so visitors download far less.
+
 ## v1.7.6 — 2026-12-17 · Bing Webmaster Tools
 ### ✨ Added
 - `BingSiteAuth.xml` at the site root, so Bing Webmaster Tools can verify ownership of kradassor.com (deployed by `.cpanel.yml`).
