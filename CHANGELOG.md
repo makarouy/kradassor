@@ -5,6 +5,12 @@
 
 ---
 
+## v1.7.5 — 2026-12-17 · Search Console fix
+### 🐞 Fixed
+- Removed a leftover `<link rel="artifact-thumbnail" href="thumb.jpg">` tag from the page head. `thumb.jpg` does not exist on the website, so Google reported it as **Not found (404)**. The build script (`split.py`) now strips this tag on every build.
+### ℹ️ Not a bug
+- **Page with redirect** in Search Console = `http://` and `www.` addresses that correctly redirect (301) to `https://kradassor.com/`. This is expected; nothing to fix.
+
 ## Telegram content — 2026-12-16 (website unchanged, still v1.7.4)
 ### ⚙️ Telegram auto-posts
 - Added 14 «Create a CV for free» videos (`telegram/media/s2v1–14`), posted daily at 19:00 from 20 Dec 2026 to 2 Jan 2027 (`telegram/queue.json`).
