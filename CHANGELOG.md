@@ -5,6 +5,10 @@
 
 ---
 
+## v1.7.6 — 2026-12-17 · Bing Webmaster Tools
+### ✨ Added
+- `BingSiteAuth.xml` at the site root, so Bing Webmaster Tools can verify ownership of kradassor.com (deployed by `.cpanel.yml`).
+
 ## v1.7.5 — 2026-12-17 · Search Console fix
 ### 🐞 Fixed
 - Removed a leftover `<link rel="artifact-thumbnail" href="thumb.jpg">` tag from the page head. `thumb.jpg` does not exist on the website, so Google reported it as **Not found (404)**. The build script (`split.py`) now strips this tag on every build.
